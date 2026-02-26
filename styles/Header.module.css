@@ -1,50 +1,74 @@
 .header {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 1rem 2rem;
-    background-color: #fff;
-    border-bottom: 1px solid #e2e8f0;
-  }
-  
-  .logo a {
-    display: flex;
-    align-items: center;
-    text-decoration: none;
-    color: #000;
-  }
-  
-  .logoText {
-    font-size: 2rem;
-    font-weight: bold;
-    margin-right: 0.5rem;
-    color: #667eea;
-  }
-  
-  .subtext {
-    font-size: 0.8rem;
-    font-weight: 500;
-    color: #a0aec0;
-  }
-  
-  .nav {
-    display: flex;
-    gap: 2rem;
-  }
-  
-  .navLink {
-    text-decoration: none;
-    color: #4a5568;
-    font-weight: 500;
-    transition: color 0.2s;
-  }
-  
-  .navLink:hover {
-    color: #667eea;
-  }
-  
-  .logout a {
-    display: flex;
-    align-items: center;
-  }
-  
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background-color: #fff;
+  border-bottom: 1px solid #e2e8f0;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  width: 100%;
+}
+
+.logo a {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  color: #000;
+}
+
+.logoText {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-right: 0.5rem;
+  color: #667eea;
+}
+
+.subtext {
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: #a0aec0;
+}
+
+.nav {
+  display: flex;
+  gap: 2rem;
+}
+
+.navLink {
+  position: relative;
+  text-decoration: none;
+  color: #4a5568;
+  font-weight: 500;
+  transition: color 0.2s;
+  padding-bottom: 5px; /* Space for the underline */
+}
+
+.navLink::after {
+  content: '';
+  position: absolute;
+  width: 100%;
+  transform: scaleX(0);
+  height: 2px;
+  bottom: 0;
+  right: 0;
+  background-color: #667eea;
+  transform-origin: bottom right;
+  transition: transform 0.3s ease-out;
+}
+
+.navLink:hover::after {
+  transform: scaleX(1);
+  transform-origin: bottom left;
+}
+
+.navLink:hover {
+  color: #667eea;
+}
+
+
+.logout a {
+  display: flex;
+  align-items: center;
+}
