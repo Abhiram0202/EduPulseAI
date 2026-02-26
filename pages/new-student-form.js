@@ -18,8 +18,24 @@ export default function NewStudentForm() {
   const handleSubmit = (e) => {
     e.preventDefault();
 
-    const average = (parseInt(math) + parseInt(science) + parseInt(english) + parseInt(history)) / 4;
-    const risk = average < 50 ? "High" : "Low";
+    const mathScore = parseInt(math);
+    const scienceScore = parseInt(science);
+    const englishScore = parseInt(english);
+    const historyScore = parseInt(history);
+
+    const averageMark = (mathScore + scienceScore + englishScore + historyScore) / 4;
+    const risk = averageMark < 50 ? "High" : "Low";
+
+    let improvement_notes = "";
+    if (risk === "High") {
+      if (mathScore < 50) improvement_notes += "Focus on improving Math scores. ";
+      if (scienceScore < 50) improvement_notes += "Focus on improving Science scores. ";
+      if (englishScore < 50) improvement_notes += "Focus on improving English scores. ";
+      if (historyScore < 50) improvement_notes += "Focus on improving History scores. ";
+    } else {
+      improvement_notes = "Maintaining good performance.";
+    }
+
 
     const newStudent = {
       id: students.length + 1,
@@ -27,11 +43,15 @@ export default function NewStudentForm() {
       collegeId,
       email,
       risk,
-      math,
-      science,
-      english,
-      history,
-      improvement_notes: "",
+      averageMark,
+      attendance: 100,
+      subjects: {
+        math: mathScore,
+        science: scienceScore,
+        english: englishScore,
+        history: historyScore,
+      },
+      improvement_notes,
     };
 
     students.push(newStudent);
