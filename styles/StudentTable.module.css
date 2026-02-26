@@ -1,0 +1,38 @@
+.tableContainer {
+    margin-top: 2rem;
+    background-color: #fff;
+    border-radius: 8px;
+    padding: 1.5rem;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    overflow-x: auto;
+  }
+  
+  .table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+  
+  .table th,
+  .table td {
+    padding: 1rem;
+    text-align: left;
+    border-bottom: 1px solid #e2e8f0;
+    white-space: nowrap;
+  }
+  
+  .table th {
+    font-size: 0.875rem;
+    text-transform: uppercase;
+    color: #a0aec0;
+  }
+  
+  .highRisk {
+    color: #e53e3e;
+    font-weight: bold;
+  }
+  
+  .lowRisk {
+    color: #48bb78;
+    font-weight: bold;
+  }
+  

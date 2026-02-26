@@ -1,0 +1,50 @@
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    background-color: #fff;
+    border-bottom: 1px solid #e2e8f0;
+  }
+  
+  .logo a {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    color: #000;
+  }
+  
+  .logoText {
+    font-size: 2rem;
+    font-weight: bold;
+    margin-right: 0.5rem;
+    color: #667eea;
+  }
+  
+  .subtext {
+    font-size: 0.8rem;
+    font-weight: 500;
+    color: #a0aec0;
+  }
+  
+  .nav {
+    display: flex;
+    gap: 2rem;
+  }
+  
+  .navLink {
+    text-decoration: none;
+    color: #4a5568;
+    font-weight: 500;
+    transition: color 0.2s;
+  }
+  
+  .navLink:hover {
+    color: #667eea;
+  }
+  
+  .logout a {
+    display: flex;
+    align-items: center;
+  }
+  

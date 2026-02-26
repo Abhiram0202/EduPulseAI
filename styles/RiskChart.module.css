@@ -1,0 +1,16 @@
+
+.chartContainer {
+  background-color: #ffffff;
+  padding: 20px;
+  border: 1px solid #a0a0a0;
+}
+
+.chartTitle {
+  margin-bottom: 25px;
+  font-size: 22px;
+  font-weight: bold;
+  text-align: center;
+  color: #333;
+  text-decoration: underline;
+  text-decoration-color: #008000;
+}
